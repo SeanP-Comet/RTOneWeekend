@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "untitled14.dir\\Debug\\main.obj",
+            "outputs": [
+                "C:\\Users\\Sean\\CLionProjects\\untitled14\\build\\untitled14.dir\\Debug\\vc143.pdb",
+                "untitled14.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
